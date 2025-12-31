@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Product</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="index.html" class="nav-home">Home</a>
+    <span class="nav-title">Create Product</span>
+</nav>
+
+<h2 class="form-heading">Add New Product</h2>
+
+<form id="createForm" class="form-container">
+    <input type="text" id="title" placeholder="Title" required />
+    <input type="number" id="price" placeholder="Price" required />
+    <input type="text" id="category" placeholder="Category" required />
+    <input type="text" id="image" placeholder="Image URL" required />
+    <textarea id="description" placeholder="Description" required></textarea>
+    <button type="submit" id="createBtn">Add Product</button>
+</form>
+
+<script src="create.js"></script>
+</body>
+</html>
